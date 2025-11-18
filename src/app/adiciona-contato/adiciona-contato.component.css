@@ -1,0 +1,9 @@
+/* Estilização para a div principal do componente adiciona-contato */
+.container {
+    /* Opcional: Adiciona um fundo branco ao conteúdo do componente */
+    background-color: rgb(133, 172, 177); 
+    /* Opcional: Adiciona um pouco de espaço interno */
+    padding: 20px;
+    /* Opcional: Borda arredondada para dar um visual mais suave */
+    border-radius: 8px; 
+  }

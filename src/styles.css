@@ -1,0 +1,17 @@
+@import 'bootstrap/dist/css/bootstrap.min.css';
+
+/* src/styles.css */
+
+/* --- Estilo de fundo Azul (Temas de Menino) --- */
+body {
+    /* Um azul suave e alegre, como 'Sky Blue' ou 'Light Cyan' */
+    background-color: #284652; /* Azul Céu (Sky Blue) */
+    
+    /* OU, se preferir um azul mais forte, como 'Dodger Blue': */
+    /* background-color: #1E90FF; */
+    
+    /* Garante que a página preencha toda a tela */
+    min-height: 100vh; 
+    margin: 0;
+    padding: 0;
+}
